@@ -1,0 +1,15 @@
+# Personal working copies must never be published.
+Soul.md
+Todo.md
+Goals/
+Journal/
+Briefings/
+Projects/
+Notes/
+.env
+.env.*
+*.key
+*.pem
+.DS_Store
+__pycache__/
+dist/
