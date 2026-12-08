@@ -48,7 +48,7 @@ coverage: partial
 ---
 ```
 
-Use a coverage value that reflects the actual check. If today's file exists, propose a reviewed update; never silently replace it. Re-read the saved result to verify it.
+Use a coverage value that reflects the actual check. Preserve earlier dated briefings so the participant can compare changes over time. If today's file exists, show the proposed update and obtain approval before changing it. Re-read the saved result to verify it and tell the participant where it lives. Briefings record what needed attention; plans and reflections provide evidence of what actually got done. A saved briefing or a sent message alone does not prove task completion.
 
 ## Boundaries and optional scheduling
 

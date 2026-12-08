@@ -19,11 +19,11 @@ All seven skills are included in full. Your context files are created from answe
 
 Create an empty folder, open it as a project in your coding app, and start a chat inside that project. Follow the workshop board's setup prompt to install the pinned release. If you already have the unpacked starter, use the interview prompt in `START-HERE.md`.
 
-Keep your personal working folder private. Do not push it to this public repository. Downloading the starter does not connect accounts, access email or schedule a briefing. Calendar access is optional for an inbox-only briefing.
+Keep your personal working folder private. Do not push it to the starter repository. Downloading the starter does not connect accounts, access email or schedule a briefing. Calendar access is optional for an inbox-only briefing.
 
 ## Release status
 
-Version 0.1.0-rc.2 is a workshop release candidate. It aligns the onboarding fresh-chat test prompt with the workshop board and adds a rule to keep every skill copy in sync. Synthetic local rehearsals in Claude Code and Codex covered installation, onboarding, fresh-chat retrieval, daily planning, corrections and missing inbox access. Final wording fixes have passed structural checks but still need an application rerun.
+Version 0.1.0-rc.3 is a workshop release candidate. It adds an essentials-only onboarding route and later continuation, preserves the chosen task system with Todo.md as the default, keeps dated briefing history, and uses the latest suitable earlier briefing when the target day has none. All source and native skill copies match. Synthetic local rehearsals in Claude Code and Codex covered installation, onboarding, fresh-chat retrieval, daily planning, corrections and missing inbox access. The revised interview and latest workflow changes have passed structural checks but still need an application rerun. The yearly-review skill remains pending the facilitator’s planned revision.
 
 Live inbox connections, unattended scheduling, Monolayer retrieval and the published download flow remain to be verified. Existing global app instructions may affect coaching; check the saved preferences in a fresh chat.
 
