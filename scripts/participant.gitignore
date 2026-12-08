@@ -1,0 +1,16 @@
+# Personal working copies must never be published.
+AGENTS.md
+CLAUDE.md
+Soul.md
+Todo.md
+Goals/
+Journal/
+Briefings/
+Projects/
+Notes/
+.env
+.env.*
+*.key
+*.pem
+.DS_Store
+__pycache__/

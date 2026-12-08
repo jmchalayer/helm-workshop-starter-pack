@@ -23,13 +23,9 @@ Keep your personal working folder private. Do not push it to the starter reposit
 
 ## Release status
 
-Version 0.1.0-rc.3 is a workshop release candidate. It adds an essentials-only onboarding route and later continuation, preserves the chosen task system with Todo.md as the default, keeps dated briefing history, and uses the latest suitable earlier briefing when the target day has none. All source and native skill copies match. Synthetic local rehearsals in Claude Code and Codex covered installation, onboarding, fresh-chat retrieval, daily planning, corrections and missing inbox access. The revised interview and latest workflow changes have passed structural checks but still need an application rerun. The yearly-review skill remains pending the facilitator’s planned revision.
+Version 0.1.0-rc.6 is a workshop release candidate. The rc.5 onboarding passed fresh-chat retrieval and the follow-up in both Claude Code and Codex. rc.6 marks anything the AI adds that you did not say as Suggested and saves it as pending until you accept it, keeps your hedges such as "possible", lets the handover follow-up work when nothing needed correcting, and gives your folder its own ignore list that also covers AGENTS.md and CLAUDE.md. The rc.6 changes have passed structural checks but still need an application rerun. The yearly-review skill still needs an application rehearsal.
 
-Live inbox connections, unattended scheduling, Monolayer retrieval and the published download flow remain to be verified. Existing global app instructions may affect coaching; check the saved preferences in a fresh chat.
-
-## Maintaining the starter
-
-Full skill sources live in `skills/`. Run `python3 scripts/build.py` from the source repository to regenerate identical copies in `.agents/skills/` and `.claude/skills/`, the installation manifest and the participant ZIP in `dist/`. Python is needed for maintaining the release, not for using its skills. The participant ZIP excludes this build script.
+Live inbox connections, unattended scheduling, Monolayer retrieval and the published download flow remain to be verified. Existing global app instructions may affect coaching; see `START-HERE.md`.
 
 MANIFEST.json describes the original installed files. Onboarding intentionally changes instructions and creates personal context, so it is not an integrity baseline for a personalised brain.
 

@@ -9,7 +9,7 @@ Coaching tone and level of challenge come only from the participant's reviewed o
 
 Cite local evidence with its actual workspace file path. Use a local file link only when the app supports it; otherwise show the path as plain text. Never turn a local path into a web URL or invent a hosted link. Use remote links only when a connected tool returns a real source URL.
 
-Paths below are defaults. Follow the approved folder map in AGENTS.md when onboarding reused existing paths or a connected Monolayer destination. Keep the existing task system if it differs from Todo.md; do not create a competing copy. If remote context is unavailable, report that gap rather than creating a local duplicate.
+Paths below are defaults. Follow the approved folder map in AGENTS.md when onboarding reused existing paths or a connected remote destination. Keep the existing task system if it differs from Todo.md; do not create a competing copy. If remote context is unavailable, report that gap rather than creating a local duplicate.
 
 
 Help the user see the few things that need attention today. Read AGENTS.md for coaching preferences and the agreed work-only or work-plus-personal scope, then Soul.md for identity, Goals/direction.md for broader direction, and the goal plan with `status: active`. Use Journal/ weekly and daily notes and Todo.md only when relevant. Do not expand into personal accounts or sensitive subjects outside the agreed scope. If scope is unclear, ask before accessing those sources.

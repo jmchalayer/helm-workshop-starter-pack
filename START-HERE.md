@@ -11,6 +11,8 @@
 Read AGENTS.md, then read skills/helm-onboarding/SKILL.md in full. This is my personal copy of the Helm starter. Before writing, tell me the exact folder you are working in and check that it is the folder I intend to use. Run the onboarding interview one question at a time, let me choose work only or personal too, and save each section after I review it.
 ```
 
+Your app's personal or global instructions also load in this folder. If the coach's tone or format in the fresh-conversation check doesn't match what you chose, check those first. If you keep global instructions, add one line to them rather than copying your coaching preferences: “In my second-brain folder, follow its AGENTS.md for coaching and format.”
+
 If the app cannot see files, open the folder in its coding workspace. A normal chat without file access cannot create the local second brain. If skill menus do not refresh, start a new conversation or use the explicit file-reading prompt above.
 
 ## Use it tomorrow

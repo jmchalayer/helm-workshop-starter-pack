@@ -4,10 +4,12 @@ import hashlib, json, re, zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 NAMES = ('helm-onboarding', 'daily-briefing', 'morning-planning', 'evening-reflection', 'weekly-planning', 'goal-planning', 'yearly-review')
-BASE = ('AGENTS.md', 'CLAUDE.md', 'README.md', 'START-HERE.md', 'VERSION', '.gitignore', 'LICENSE')
+BASE = ('AGENTS.md', 'CLAUDE.md', 'README.md', 'START-HERE.md', 'VERSION', 'LICENSE')
 
 def build():
     files = {name: (ROOT / name).read_bytes() for name in BASE}
+    # Participant folders get their own ignore list; the repository's .gitignore must keep AGENTS.md tracked.
+    files['.gitignore'] = (ROOT / 'scripts' / 'participant.gitignore').read_bytes()
     for name in NAMES:
         data = (ROOT / 'skills' / name / 'SKILL.md').read_bytes()
         text = data.decode()
