@@ -239,7 +239,9 @@ Say what is saved and where, in a short list. Check which local skills are prese
 
 Then give me this complete prompt to paste into a **new conversation in the same workspace**. For Monolayer, replace the first sentence with the exact approved brain and instruction path before handing it over:
 
-> Read this second brain's working instructions, identity context and active goals. Without asking me to repeat the onboarding, tell me what I am trying to achieve, which constraint or obstacle matters most, and one useful next step. Point to the files supporting your answer. Separate what I told you from your interpretation, and tell me what you don't yet know. Apply my chosen coaching style without inventing a personal pattern.
+> Read my saved context, goals and coaching preferences. Tell me what I’m focusing on, what constraints you should respect and how I want you to coach me. Show which files you used. Flag anything you couldn’t find rather than guessing.
+
+Use this exact wording. It matches the workshop board, so participants see one test prompt, not two.
 
 Ask me to correct anything it gets wrong. In that fresh conversation, use this follow-up:
 

@@ -23,7 +23,7 @@ Keep your personal working folder private. Do not push it to this public reposit
 
 ## Release status
 
-Version 0.1.0-rc.1 is a workshop release candidate. Synthetic local rehearsals in Claude Code and Codex covered installation, onboarding, fresh-chat retrieval, daily planning, corrections and missing inbox access. Final wording fixes have passed structural checks but still need an application rerun.
+Version 0.1.0-rc.2 is a workshop release candidate. It aligns the onboarding fresh-chat test prompt with the workshop board and adds a rule to keep every skill copy in sync. Synthetic local rehearsals in Claude Code and Codex covered installation, onboarding, fresh-chat retrieval, daily planning, corrections and missing inbox access. Final wording fixes have passed structural checks but still need an application rerun.
 
 Live inbox connections, unattended scheduling, Monolayer retrieval and the published download flow remain to be verified. Existing global app instructions may affect coaching; check the saved preferences in a fresh chat.
 
